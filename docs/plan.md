@@ -5,7 +5,7 @@ importa no es "qué código se escribe", sino **cómo sabe David que funciona**.
 
 ---
 
-## Fase 0 — Cimientos · en curso
+## Fase 0 — Cimientos · completa
 
 - [x] Carpeta `central/` con `movil/` y `servidor/`
 - [x] App clonada del original, que sigue intacto en
@@ -16,8 +16,12 @@ importa no es "qué código se escribe", sino **cómo sabe David que funciona**.
 - [x] `repo_inventario` (un proyecto Android que había quedado anidado) fuera del
       clon
 - [x] `CLAUDE.md` y `docs/`
-- [ ] Repo git nuevo para el clon — el remote quedó **eliminado** a propósito, para
-      que un push distraído no sobrescriba el repo de la app original
+- [x] Repos en GitHub, los dos bajo la cuenta `AraizaDav`: la app en
+      `sistemaAppInventario` y el servidor en `InventarioAPI`. Al clon se le había
+      quitado el remote a propósito, para que un push distraído no sobrescribiera el
+      repo de la app original
+- [x] Esta documentación, en su propio repo: `central/` versiona solo `docs/` y
+      `CLAUDE.md`, e ignora `movil/` y `servidor/` para no anidar repos
 
 **Probado:** las dos piezas compilan (`app-debug.apk` 8.9 MB; API sin errores ni
 advertencias), y el manifest fusionado confirma la identidad nueva.
