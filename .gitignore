@@ -1,0 +1,5 @@
+# Este repo versiona SOLO la documentacion de la suite. Las dos piezas tienen su
+# propio repo, y sin estas exclusiones git intentaria tragarselas o las trataria
+# como submodulos, que es justo lo que se quiere evitar.
+movil/
+servidor/
